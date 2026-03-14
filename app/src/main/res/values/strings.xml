@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Despesas Pessoais</string>
+
+    <string name="login_title">Bem-vindo</string>
+    <string name="login_subtitle">Faça login para continuar</string>
+    <string name="btn_login">Entrar</string>
+    <string name="link_register">Não tem uma conta? Cadastre-se</string>
+
+    <string name="register_title">Criar Conta</string>
+    <string name="register_subtitle">Preencha os dados abaixo</string>
+    <string name="btn_register">Cadastrar</string>
+    <string name="link_login">Já tem uma conta? Entre</string>
+
+    <string name="form_title_new">Nova Despesa</string>
+    <string name="form_title_edit">Editar Despesa</string>
+    <string name="hint_expense_title">Título</string>
+    <string name="hint_expense_value">Valor</string>
+    <string name="hint_expense_date">Data</string>
+    <string name="btn_save">Salvar</string>
+    <string name="btn_delete">Excluir</string>
+
+    <string name="home_title">Minhas Despesas</string>
+    <string name="total_label">Total</string>
+    <string name="empty_list">Nenhuma despesa por aqui.</string>
+    <string name="menu_logout">Sair</string>
+    <string name="loading">Carregando...</string>
+    
+    <string name="error_required">Campo obrigatório</string>
+    <string name="error_invalid_email">E-mail inválido</string>
+    <string name="error_short_password">Senha muito curta</string>
+    <string name="error_password_mismatch">Senhas não conferem</string>
+    <string name="error_invalid_value">Valor inválido</string>
+    <string name="msg_login_success">Sucesso!</string>
+    <string name="msg_register_success">Conta criada!</string>
+    <string name="msg_expense_saved">Salvo com sucesso!</string>
+    <string name="msg_expense_deleted">Excluído!</string>
+    <string name="msg_delete_confirm">Deseja excluir?</string>
+    <string name="msg_logout_confirm">Deseja sair?</string>
+    <string name="btn_yes">Sim</string>
+    <string name="btn_no">Não</string>
+    <string name="btn_cancel">Cancelar</string>
+
+    <string name="hint_email">E-mail</string>
+    <string name="hint_password">Senha</string>
+    <string name="hint_name">Nome</string>
+    <string name="hint_confirm_password">Confirmar Senha</string>
+</resources>
