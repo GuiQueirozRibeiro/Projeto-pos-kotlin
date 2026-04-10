@@ -14,7 +14,6 @@ import br.com.guilhermequeiroz.despesaspessoais.databinding.ActivityHomeBinding
 import br.com.guilhermequeiroz.despesaspessoais.firebase.FirebaseHelper
 import br.com.guilhermequeiroz.despesaspessoais.models.Expense
 import br.com.guilhermequeiroz.despesaspessoais.utils.SessionManager
-import br.com.guilhermequeiroz.despesaspessoais.activities.ExpenseFormActivity
 import java.text.NumberFormat
 import java.util.Locale
 
@@ -24,6 +23,8 @@ class HomeActivity : AppCompatActivity() {
     private lateinit var session: SessionManager
     private lateinit var adapter: ExpenseAdapter
     private val expenses = mutableListOf<Expense>()
+
+    private val ptBR = Locale.Builder().setLanguage("pt").setRegion("BR").build()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -55,6 +56,10 @@ class HomeActivity : AppCompatActivity() {
                 putExtra(ExpenseFormActivity.EXTRA_TITLE, expense.title)
                 putExtra(ExpenseFormActivity.EXTRA_VALUE, expense.value)
                 putExtra(ExpenseFormActivity.EXTRA_DATE, expense.date)
+                putExtra(ExpenseFormActivity.EXTRA_DESC, expense.description)
+                putExtra(ExpenseFormActivity.EXTRA_URL, expense.imageUrl)
+                putExtra(ExpenseFormActivity.EXTRA_LAT, expense.latitude)
+                putExtra(ExpenseFormActivity.EXTRA_LON, expense.longitude)
             }
             startActivity(intent)
         }
@@ -97,7 +102,7 @@ class HomeActivity : AppCompatActivity() {
         binding.rvExpenses.visibility = if (expenses.isEmpty()) View.GONE else View.VISIBLE
 
         val total = expenses.sumOf { it.value }
-        val fmt = NumberFormat.getCurrencyInstance(Locale("pt", "BR"))
+        val fmt = NumberFormat.getCurrencyInstance(ptBR)
         binding.tvTotal.text = fmt.format(total)
     }
 
